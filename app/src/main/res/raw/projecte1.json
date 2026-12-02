@@ -1,0 +1,66 @@
+
+{
+  "treball": {
+    "professions": ["metge", "mestre", "advocat", "cuiner", "infermer", "enginyer", "periodista", "arquitecte"],
+    "llocs_de_treball": ["oficina", "fàbrica", "hospital", "escola", "botiga", "restaurant", "taller", "laboratori"],
+    "material_de_treball": ["ordinador", "teclat", "ratolí", "agenda", "llibreta", "bolígraf", "carpeta", "impressora"],
+    "accions_laborals": ["treballar", "estudiar", "reunir-se", "escriure", "dissenyar", "vendre", "organitzar", "presentar"],
+    "conceptes_laborals": ["sou", "contracte", "horari", "vacances", "reunió", "projecte", "empresa", "company"]
+  },
+  "oci": {
+    "esports": ["futbol", "bàsquet", "tennis", "natació", "ciclisme", "córrer", "escalada", "ioga"],
+    "jocs": ["escacs", "cartes", "dòmino", "parxís", "trencaclosques", "videojoc", "trivial", "sudoku"],
+    "cultura": ["teatre", "cinema", "museu", "concert", "exposició", "òpera", "circ", "festival"],
+    "aficions": ["pintar", "llegir", "cuinar", "fotografiar", "col·leccionar", "cosir", "ballar", "jardineria"],
+    "natura": ["excursió", "muntanya", "platja", "bosc", "riu", "llac", "càmping", "pícnic"]
+  },
+  "casa": {
+    "habitacions": ["cuina", "bany", "menjador", "dormitori", "sala", "passadís", "garatge", "terrassa"],
+    "mobles": ["sofà", "taula", "cadira", "llit", "armari", "prestatgeria", "escriptori", "tauleta"],
+    "electrodomestics": ["nevera", "forn", "microones", "rentadora", "assecadora", "rentaplats", "torradora", "aspiradora"],
+    "estris": ["escombra", "fregona", "galleda", "esponja", "drap", "raspall", "cubell", "recollidor"],
+    "objectes": ["clau", "llum", "mirall", "rellotge", "cortina", "catifa", "coixí", "manta"]
+  },
+  "menjar": {
+    "fruites": ["poma", "pera", "plàtan", "taronja", "maduixa", "préssec", "raïm", "síndria"],
+    "verdures": ["pastanaga", "ceba", "tomàquet", "enciam", "carbassó", "albergínia", "bròquil", "espinacs"],
+    "carns": ["pollastre", "vedella", "porc", "xai", "gall dindi", "conill", "ànec", "pernil"],
+    "peixos": ["salmó", "tonyina", "bacallà", "sardina", "lluç", "orada", "rap", "seitó"],
+    "altres_aliments": ["arròs", "pasta", "pa", "formatge", "ou", "iogurt", "llenties", "patata"]
+  },
+  "begudes": {
+    "aigua_i_similars": ["aigua", "aigua amb gas", "aigua amb llimona", "aigua de coco", "tònica", "soda", "isotònica", "llimonada"],
+    "sucs": ["suc de taronja", "suc de poma", "suc de pinya", "suc de préssec", "suc de raïm", "suc de mango", "suc de tomàquet", "suc de pastanaga"],
+    "cafes": ["cafè sol", "cafè amb llet", "tallat", "cappuccino", "cafè americà", "cafè descafeïnat", "cafè amb gel", "cafè amb gelat"],
+    "infusions": ["te verd", "te negre", "camamilla", "menta", "til·la", "rooibos", "gingebre", "poliol"],
+    "begudes_lacties_i_altres": ["llet", "batut", "xocolata calenta", "orxata", "kefir", "beguda de civada", "beguda d'ametlla", "beguda d'arròs"]
+  },
+  "salut": {
+    "parts_del_cos": ["cap", "braç", "cama", "esquena", "coll", "genoll", "peu", "mà"],
+    "símptomes": ["febre", "tos", "mal de cap", "mareig", "nàusees", "cansament", "picor", "dolor"],
+    "professionals": ["metge", "infermer", "dentista", "psicòleg", "fisioterapeuta", "farmacèutic", "pediatre", "cirurgià"],
+    "medicaments_i_material": ["termòmetre", "benes", "gases", "tiretes", "xarop", "crema", "pastilles", "desinfectant"],
+    "habits_saludables": ["dormir", "caminar", "córrer", "estirar", "meditar", "hidratar-se", "descansar", "respirar"]
+  },
+  "persones": {
+    "familia": ["mare", "pare", "germà", "germana", "avi", "àvia", "oncle", "cosina"],
+    "relacions": ["amic", "amiga", "parella", "company", "veí", "conegut", "enemic", "col·lega"],
+    "professions": ["professor", "metge", "cuiner", "policia", "bomber", "advocat", "mecànic", "cambrer"],
+    "descripcio_fisica": ["alt", "baix", "prim", "fort", "ros", "morè", "jove", "gran"],
+    "personalitat": ["simpàtic", "tímid", "alegre", "seriós", "generós", "pacient", "creatiu", "responsable"]
+  },
+  "emocions": {
+    "positives": ["alegria", "felicitat", "amor", "il·lusió", "esperança", "orgull", "gratitud", "tranquil·litat"],
+    "negatives": ["tristesa", "ràbia", "por", "gelosia", "enveja", "frustració", "vergonya", "culpa"],
+    "sorpresa_i_intensitat": ["sorpresa", "admiració", "eufòria", "entusiasme", "fascinació", "decepció", "desànim", "nostàlgia"],
+    "relacions_emocionals": ["afecte", "tendresa", "confiança", "respecte", "compassió", "empatia", "estima", "rebuig"],
+    "estats_danim": ["calma", "nerviosisme", "estrès", "avorriment", "motivació", "inseguretat", "serenitat", "cansament"]
+  },
+  "sortir": {
+    "restaurants": ["restaurant", "pizzeria", "hamburgueseria", "braseria", "sushi", "taperia", "marisqueria", "bufet"],
+    "bars_i_locals": ["bar", "pub", "discoteca", "terrassa", "cafeteria", "cocteleria", "cerveseria", "xiringuito"],
+    "activitats": ["sopar", "ballar", "cantar", "passejar", "conversar", "celebrar", "brindar", "socialitzar"],
+    "llocs": ["cinema", "teatre", "concert", "museu", "parc", "platja", "bolera", "karaoke"],
+    "moments_i_esdeveniments": ["cita", "festa", "aniversari", "casament", "revetlla", "festival", "sopar", "trobada"]
+  }
+}
